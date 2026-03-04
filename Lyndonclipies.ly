@@ -37,10 +37,9 @@ header{
     background:#66bb6a;
     color:blue;
 }
-.marquee-container{
-background:white;
-padding:10px;
-text-align:center;
+.marquee-container{ackground:white;
+    padding:10px;
+    text-align:center;
 }
 .marquee-container img{
 height:200px;
@@ -69,8 +68,7 @@ display:grid;
 grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
 gap:20px;
 }
-.card{
-background:hotpink;
+.card{ackground:hotpink;
 padding:15px;
 border-radius:10px;
 text-align:center;
@@ -116,8 +114,7 @@ margin:10px auto;
 border-radius:8px;
 width:80%;
 }
-.video-section{
-background:white;
+.video-section{ackground:white;
 padding:20px;
 margin:20px auto;
 width:80%;
@@ -149,14 +146,12 @@ position:fixed;
 top:0;
 left:0;
 width:100%;
-height:100%;
-background:rgba(0,0,0,0.6);
+height:100%;ackground:rgba(0,0,0,0.6);
 justify-content:center;
 align-items:center;
 z-index:999;
 }
-#popupBox{
-background:white;
+#popupBox{ackground:white;
 padding:20px;
 border-radius:10px;
 width:300px;
@@ -342,7 +337,7 @@ let cards=document.querySelectorAll(".card");
 
 cards.forEach(card=>{
 let name=card.querySelector("h3").innerText.toLowerCase();
-if(name.includes(input) && input!==""){
+if(name.includes(input) && input!=""){
 document.getElementById("popupContent").innerHTML=card.innerHTML;
 document.getElementById("searchPopup").style.display="flex";
 }
